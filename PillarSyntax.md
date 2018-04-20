@@ -1,4 +1,4 @@
-## Install pillar on our computer
+# Install pillar on our computer
 Most of the information about pillar are available [here](https://ci.inria.fr/pharo-contribution/job/EnterprisePharoBook/lastSuccessfulBuild/artifact/book-result/PillarChap/Pillar.pdf). But we provide there a quick strater quite in order to compile in PDF/html the book source code.
 
 ### Install for Linux users
@@ -13,7 +13,7 @@ Those command line will download a pharo distribution made for pillar.
 In order to build a human reading file, you need to compile the source file :
 
     ./pillar export --to=html book.pillar
-## Cheatsheets
+# Cheatsheets
 information from [html](https://ci.inria.fr/pharo-contribution/job/EnterprisePharoBook/lastSuccessfulBuild/artifact/book-result/PillarChap/Pillar.html). Pillar is a maked language as markdown.
 
 ### Chapters & Sections
