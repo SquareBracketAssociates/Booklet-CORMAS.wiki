@@ -19,13 +19,15 @@ docker run --tty --rm --volume $PWD:/work dpollet/texlive:pillar bash -c "make s
 * `--volume` mount a volume inside docker running `$PWD` for host directory and `/work` place inside docker.
 * `bash -c` allow you to send bash command
 
-## Travis stuff
-
+# Travis
+## Travis- toolkit
 Some stuff need to be configure on travis-cu website. After that, 
 
 You need to produce a `.travis.yml` to drive travis durnig the ci phase. To help the `.travis.yml` file construction you can install a toolkit developped in ruby : Travis Command-line Tool 
 
 * Install the command-line tool : `gem install travis -v 1.7.5 --no-rdoc --no-ri` 
+
+## Generate .travis.yml
 * Run the command-line tool inside your github reprository to generate encrypted key well formated : `travis setup releases`
 
 It will generate some thing like : 
