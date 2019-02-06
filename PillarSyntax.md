@@ -3,16 +3,16 @@ Most of the information about pillar are available [here](https://ci.inria.fr/ph
 
 ### Install for Linux users
 Those command line will download a pharo distribution made for pillar.
-
-`git clone git@github.com:cormas/Booklet-CORMAS.git`
-`cd Booklet-CORMAS/`
-`git clone https://github.com/pillar-markup/pillar.git -b dev-7`
-`cd pillar && ./scripts/build.sh && cd ..`
-`cd Booklet-CORMAS/`
-`. pillar/scripts/ci/ensure_latex.sh`
-`./pillar/scripts/ci/ensure_book_dependencies.sh`
-`./pillar/build/pillar build pdf`
-
+```
+git clone git@github.com:cormas/Booklet-CORMAS.git
+cd Booklet-CORMAS/
+git clone https://github.com/pillar-markup/pillar.git -b dev-7
+cd pillar && ./scripts/build.sh && cd ..
+cd Booklet-CORMAS/
+. pillar/scripts/ci/ensure_latex.sh
+./pillar/scripts/ci/ensure_book_dependencies.sh
+./pillar/build/pillar build pdf
+```
 It produce a pdf file : _result/pdf/book.pdf
 
 ## Compilation from sources
