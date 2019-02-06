@@ -1,12 +1,19 @@
 # Install pillar on our computer
-Most of the information about pillar are available [here](https://ci.inria.fr/pharo-contribution/job/EnterprisePharoBook/lastSuccessfulBuild/artifact/book-result/PillarChap/Pillar.pdf). But we provide there a quick strater quite in order to compile in PDF/html the book source code.
+Most of the information about pillar are available [here](https://ci.inria.fr/pharo-contribution/job/EnterprisePharoBook/lastSuccessfulBuild/artifact/book-result/PillarChap/Pillar.pdf). But we provide there a quick starter quite in order to compile in PDF/html the book source code.
 
 ### Install for Linux users
 Those command line will download a pharo distribution made for pillar.
 
-    wget https://raw.githubusercontent.com/pillar-markup/pillar/master/download.sh
-    chmod +x download.sh
-    ./download.sh
+`git clone git@github.com:cormas/Booklet-CORMAS.git`
+`cd Booklet-CORMAS/`
+`git clone https://github.com/pillar-markup/pillar.git -b dev-7`
+`cd pillar && ./scripts/build.sh && cd ..`
+`cd Booklet-CORMAS/`
+`. pillar/scripts/ci/ensure_latex.sh`
+`./pillar/scripts/ci/ensure_book_dependencies.sh`
+`./pillar/build/pillar build pdf`
+
+It produce a pdf file : _result/pdf/book.pdf
 
 ## Compilation from sources
 
