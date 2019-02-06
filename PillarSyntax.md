@@ -13,7 +13,7 @@ cd Booklet-CORMAS/
 ./pillar/scripts/ci/ensure_book_dependencies.sh
 ./pillar/build/pillar build pdf
 ```
-It produce a pdf file : _result/pdf/book.pdf
+It produce a pdf file : `_result/pdf/book.pdf`
 
 ## Compilation from sources
 
